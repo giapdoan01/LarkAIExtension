@@ -1,0 +1,10 @@
+Lark APIKEY hiện tại đang dùng ở Tài Khoản Đoàn Kim Giáp ngoài BQ
+Muốn sử dụng được vào nội bộ BQ:
+    1. Tạo app Developer bằng tài khoản join BQ
+    2. Cấp đầy đủ Pemission & Scope : - bitable:app:readonly
+                                      - bitable:record
+                                      - base:table:read
+    Lưu ý: Những Pemission & Scope này là cần thiết nếu không sẽ không lấy được dữ liệu từ bảng base
+    3. request Tài khoản Admin Approval để cho app developer này được pushlish và join vào doanh nghiệp BQ
+    4. Lưu lại APP_ID và SECRET_ID
+    5. Phải có 2 ID này thì Lark Node SDK mới đọc được dữ liệu bảng lark base gửi về
