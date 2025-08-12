@@ -87,30 +87,30 @@ Bắt đầu phân tích:`,
     const aiResponse = result.choices[0]?.message?.content || "Không có phản hồi từ AI"
 
     // Kiểm tra nếu có từ khóa yêu cầu biểu đồ
-    const hasChartKeywords = /vẽ|biểu đồ|chart|dashboard|trực quan|graph|visualiz/i.test(message)
-    let parsedResponse = null
+      const hasChartKeywords = /vẽ|biểu đồ|chart|dashboard|trực quan|graph|visualiz/i.test(message)
+      let parsedResponse = null
 
-    if (hasChartKeywords) {
-      try {
-        parsedResponse = JSON.parse(aiResponse.trim())
-      } catch (e) {
-        const jsonMatch = aiResponse.match(/\{[\s\S]*\}/)
-        if (jsonMatch) {
-          parsedResponse = JSON.parse(jsonMatch[0])
+      if (hasChartKeywords) {
+        try {
+          parsedResponse = JSON.parse(aiResponse.trim())
+        } catch (e) {
+          const jsonMatch = aiResponse.match(/\{[\s\S]*\}/)
+          if (jsonMatch) {
+            parsedResponse = JSON.parse(jsonMatch[0])
+          }
+        }
+
+        if (parsedResponse?.hasChart && parsedResponse.chartConfig?.data?.datasets) {
+          return NextResponse.json({
+            message: parsedResponse.message,
+            hasChart: true,
+            chartConfig: parsedResponse.chartConfig,
+            insights: parsedResponse.insights || [],
+            finish_reason: result.choices[0]?.finish_reason,
+            usage: result.usage,
+          })
         }
       }
-
-      if (parsedResponse?.hasChart && parsedResponse.chartConfig?.data?.datasets) {
-        return NextResponse.json({
-          message: parsedResponse.message,
-          hasChart: true,
-          chartConfig: parsedResponse.chartConfig,
-          insights: parsedResponse.insights || [],
-          finish_reason: result.choices[0]?.finish_reason,
-          usage: result.usage,
-        })
-      }
-    }
 
     // Nếu không có biểu đồ thì trả về văn bản thường
     return NextResponse.json({
