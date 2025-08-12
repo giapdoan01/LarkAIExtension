@@ -75,12 +75,12 @@ return (
         }}
         onMouseEnter={(e) => {
           if (!isDisabled && userInput.trim()) {
-            e.currentTarget.style.backgroundColor = '#059669'
+            e.currentTarget.style.backgroundColor = '#df6f05ff'
           }
         }}
         onMouseLeave={(e) => {
           if (!isDisabled && userInput.trim()) {
-            e.currentTarget.style.backgroundColor = '#10b981'
+            e.currentTarget.style.backgroundColor = '#F97A00'
           }
         }}
       >

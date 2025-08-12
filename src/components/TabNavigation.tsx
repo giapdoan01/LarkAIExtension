@@ -25,7 +25,7 @@ return (
       style={{
         flex: 1,
         padding: '12px 16px',
-        backgroundColor: activeTab === "chat" ? '#3b82f6' : 'transparent',
+        backgroundColor: activeTab === "chat" ? '#ff8e2bff' : 'transparent',
         color: activeTab === "chat" ? 'white' : '#64748b',
         border: 'none',
         borderRadius: '8px',
@@ -58,7 +58,7 @@ return (
       style={{
         flex: 1,
         padding: '12px 16px',
-        backgroundColor: activeTab === "chart" ? '#3b82f6' : 'transparent',
+        backgroundColor: activeTab === "chart" ? '#ff8e2bff' : 'transparent',
         color: activeTab === "chart" ? 'white' : '#64748b',
         border: 'none',
         borderRadius: '8px',

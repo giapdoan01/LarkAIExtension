@@ -28,8 +28,8 @@ return (
           marginBottom: '16px',
           padding: '16px',
           borderRadius: '12px',
-          backgroundColor: msg.role === "user" ? '#dbeafe' : '#f0f9ff',
-          border: `1px solid ${msg.role === "user" ? '#93c5fd' : '#7dd3fc'}`,
+          backgroundColor: msg.role === "user" ? '#e0f9ebff' : '#f5eae1ff',
+          border: `1px solid ${msg.role === "user" ? '#6ff671ff' : '#ffb870ff'}`,
           maxWidth: '85%',
           marginLeft: msg.role === "user" ? 'auto' : '0',
           marginRight: msg.role === "user" ? '0' : 'auto'
@@ -39,7 +39,7 @@ return (
           style={{
             fontWeight: '600',
             marginBottom: '8px',
-            color: msg.role === "user" ? '#1e40af' : '#0c4a6e',
+            color: msg.role === "user" ? '#08951bff' : '#e87204ff',
             fontSize: '14px'
           }}
         >

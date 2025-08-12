@@ -50,7 +50,7 @@ return (
           cursor: 'pointer',
           transition: 'border-color 0.2s ease',
         }}
-        onFocus={(e) => e.target.style.borderColor = '#3b82f6'}
+        onFocus={(e) => e.target.style.borderColor = '#ff8e2bff'}
         onBlur={(e) => e.target.style.borderColor = '#e5e7eb'}
       >
         <option value="">-- Chọn bảng --</option>
@@ -66,7 +66,7 @@ return (
       onClick={onGetData}
       disabled={loading}
       style={{
-        backgroundColor: loading ? '#9ca3af' : '#3b82f6',
+        backgroundColor: loading ? '#9ca3af' : '#ff8e2bff',
         color: 'white',
         padding: '12px 24px',
         border: 'none',
@@ -79,13 +79,13 @@ return (
       }}
       onMouseEnter={(e) => {
         if (!loading) {
-          e.currentTarget.style.backgroundColor = '#2563eb'
+          e.currentTarget.style.backgroundColor = '#ff8419ff'
           e.currentTarget.style.transform = 'translateY(-1px)'
         }
       }}
       onMouseLeave={(e) => {
         if (!loading) {
-          e.currentTarget.style.backgroundColor = '#3b82f6'
+          e.currentTarget.style.backgroundColor = '#ffa556ff'
           e.currentTarget.style.transform = 'translateY(0)'
         }
       }}

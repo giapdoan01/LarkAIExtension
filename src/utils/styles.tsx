@@ -19,7 +19,7 @@ header: {
 },
 
 logo: {
-  backgroundColor: '#3b82f6',
+  backgroundColor: '#ff7700ff',
   color: 'white',
   padding: '8px 12px',
   borderRadius: '8px',
